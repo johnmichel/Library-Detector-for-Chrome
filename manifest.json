@@ -39,5 +39,10 @@
             "js": ["content_scripts/run.js"],
             "run_at": "document_idle"
         }
-    ]
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "library-detector-for-chrome@johnmichel.github.io"
+        }
+    }
 }
